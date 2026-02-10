@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 600;
+  color: #2b2b29;
+  text-align: center;
+
+  height: 100vh;
+  background: linear-gradient(#ffffff, #f7e7cb);
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+h1 {
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+
+a {
+  transition: all ease;
+  transition-duration: 125ms;
+}
+
+ul li a:hover {
+  color: #000000;
+}
+
+.primary-btn {
+  background-color: rgb(42, 199, 102);
+  border-radius: 100px;
+  padding: 15px 30px;
+
+  font-size: 0.75rem;
+  color: white;
+  transition: all ease;
+  transition-duration: 125ms;
+}
+
+.primary-btn:hover {
+  scale: 1.035;
+}
+
+.secondary-btn {
+  border: 2px solid rgba(43, 43, 41, 0.1);
+  border-radius: 100px;
+  padding: 15px 30px;
+
+  font-size: 0.75rem;
+  transition: all ease;
+  transition-duration: 125ms;
+}
+
+.secondary-btn:hover {
+  scale: 1.035;
+}
+
+.icon-design {
+  border: 2px solid rgba(43, 43, 41, 0.1);
+  border-radius: 100px;
+  padding: 16px;
+  font-size: 0.75rem;
+  transition: all ease;
+  transition-duration: 125ms;
+}
+
+.icon-design:hover {
+  scale: 1.035;
+}
+
+.tert-btn {
+  transition: all;
+  transition-duration: 125ms;
+}
+
+.tert-btn:hover {
+  .icon-design {
+    scale: 1.035;
+  }
+  color: #000000;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  margin-top: 25px;
+}
+
+.hero-img {
+  background-image: url("../src/assets/charity-hero.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.horizontal-line {
+  margin-top: 56px;
+  padding-inline: 5px;
+  margin-inline: auto;
+  width: 92.5%;
+  border-top: 2px solid rgba(43, 43, 41, 0.1);
+}
+
+.company-logos {
+  filter: saturate(0);
+}
