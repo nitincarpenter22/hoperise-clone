@@ -8,8 +8,9 @@ body {
   color: #2b2b29;
   text-align: center;
 
-  height: 100vh;
+  min-height: 100vh;
   background: linear-gradient(#ffffff, #f7e7cb);
+  overflow-x: hidden;
 }
 
 button,
@@ -30,11 +31,12 @@ ul li a:hover {
   color: #000000;
 }
 
+/* ===== Buttons ===== */
+
 .primary-btn {
   background-color: rgb(42, 199, 102);
   border-radius: 100px;
   padding: 15px 30px;
-
   font-size: 0.75rem;
   color: white;
   transition: all ease;
@@ -53,7 +55,6 @@ ul li a:hover {
   border: 2px solid rgba(43, 43, 41, 0.1);
   border-radius: 100px;
   padding: 15px 30px;
-
   font-size: 0.75rem;
   transition: all ease;
   transition-duration: 125ms;
@@ -103,20 +104,128 @@ ul li a:hover {
   color: #000000;
 }
 
+/* ===== Hero Section — fills viewport ===== */
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(100vh - 80px);
+}
+
+@media (min-width: 1024px) {
+  .hero-section {
+    height: calc(100vh - 80px);
+    min-height: auto;
+    overflow: hidden;
+  }
+}
+
+/* ===== Hero Content ===== */
+
 .hero-content {
   display: flex;
   flex-direction: column;
   gap: 36px;
-
   margin-top: 25px;
+  flex: 1;
+  justify-content: center;
 }
 
-.hero-img {
+/* ===== Hero Image — shared background ===== */
+
+.hero-img,
+.hero-img-mobile {
   background-image: url("../src/assets/charity-hero.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
 }
+
+/* ===== Mobile Image: shown above heading on small screens ===== */
+
+.hero-img-mobile {
+  display: block;
+  width: 200px;
+  height: 100px;
+  border-radius: 999px;
+  margin-inline: auto;
+}
+
+@media (min-width: 480px) {
+  .hero-img-mobile {
+    width: 260px;
+    height: 120px;
+  }
+}
+
+/* Hide mobile image on desktop (sm = 640px, same as where inline image appears) */
+@media (min-width: 640px) {
+  .hero-img-mobile {
+    display: none;
+  }
+}
+
+/* ===== Desktop inline image: hidden on mobile, shown on desktop ===== */
+
+.hero-img-desktop {
+  display: none !important;
+}
+
+@media (min-width: 640px) {
+  .hero-img-desktop {
+    display: inline !important;
+  }
+}
+
+/* ===== Hero Heading — responsive font size ===== */
+/* The h1 has original Tailwind classes (text-[9rem] leading-38) for desktop.
+   We override for smaller screens only. */
+
+.hero-heading {
+  font-size: 2.5rem !important;
+  line-height: 1.15 !important;
+}
+
+@media (min-width: 480px) {
+  .hero-heading {
+    font-size: 3.2rem !important;
+    line-height: 1.12 !important;
+  }
+}
+
+@media (min-width: 640px) {
+  .hero-heading {
+    font-size: 4.5rem !important;
+    line-height: 1.1 !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-heading {
+    font-size: 6rem !important;
+    line-height: 1.08 !important;
+  }
+}
+
+/* At lg (1024px+), remove overrides so original Tailwind classes take effect */
+@media (min-width: 1024px) {
+  .hero-heading {
+    font-size: 9rem !important;
+    line-height: 9.5rem !important;
+  }
+
+  .hero-content {
+    gap: 24px;
+    margin-top: 0;
+  }
+
+  .horizontal-line {
+    margin-top: 0;
+  }
+}
+
+/* ===== Bottom Bar ===== */
 
 .horizontal-line {
   margin-top: 56px;
@@ -128,4 +237,141 @@ ul li a:hover {
 
 .company-logos {
   filter: saturate(0);
+}
+
+/* ===== Desktop Bottom Bar — hidden on mobile ===== */
+
+.desktop-bottom-bar {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .desktop-bottom-bar {
+    display: flex;
+  }
+}
+
+/* ===== Mobile Bottom Bar — hidden on desktop ===== */
+
+.mobile-bottom-bar {
+  display: block;
+  margin-top: 20px;
+  padding-block: 12px;
+  width: 94%;
+}
+
+@media (min-width: 768px) {
+  .mobile-bottom-bar {
+    display: none;
+  }
+}
+
+.mobile-bottom-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+}
+
+.mobile-bottom-logos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(43, 43, 41, 0.06);
+}
+
+.mobile-bottom-logos .company-logos {
+  width: 70px;
+}
+
+.mobile-bar-text {
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.mobile-icon {
+  padding: 10px;
+}
+
+@media (max-width: 479px) {
+  .mobile-bottom-logos .company-logos {
+    width: 55px;
+  }
+
+  .mobile-bar-text {
+    font-size: 0.6rem;
+  }
+
+  .mobile-icon {
+    padding: 8px;
+  }
+}
+
+/* ===== Hamburger Menu Lines ===== */
+
+.hamburger-line {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #2b2b29;
+  border-radius: 2px;
+  transition: all 300ms ease;
+}
+
+/* ===== Mobile Menu Overlay ===== */
+
+.mobile-menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 300ms ease;
+  z-index: 30;
+}
+
+.mobile-menu-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ===== Mobile Menu Drawer ===== */
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  max-width: 80vw;
+  height: 100vh;
+  background: linear-gradient(180deg, #ffffff, #fdf3e3);
+  padding: 80px 32px 32px;
+  transform: translateX(100%);
+  transition: transform 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 40;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.08);
+}
+
+.mobile-menu.open {
+  transform: translateX(0);
+}
+
+.mobile-menu ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(43, 43, 41, 0.08);
+}
+
+.mobile-menu ul li a {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+@media (min-width: 768px) {
+  .mobile-menu,
+  .mobile-menu-overlay {
+    display: none !important;
+  }
 }
