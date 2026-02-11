@@ -45,6 +45,10 @@ ul li a:hover {
   scale: 1.035;
 }
 
+.primary-btn:active {
+  scale: 0.98;
+}
+
 .secondary-btn {
   border: 2px solid rgba(43, 43, 41, 0.1);
   border-radius: 100px;
@@ -57,6 +61,10 @@ ul li a:hover {
 
 .secondary-btn:hover {
   scale: 1.035;
+}
+
+.secondary-btn:active {
+  scale: 0.98;
 }
 
 .icon-design {
@@ -72,6 +80,10 @@ ul li a:hover {
   scale: 1.035;
 }
 
+.icon-design:active {
+  scale: 0.98;
+}
+
 .tert-btn {
   transition: all;
   transition-duration: 125ms;
@@ -80,6 +92,13 @@ ul li a:hover {
 .tert-btn:hover {
   .icon-design {
     scale: 1.035;
+  }
+  color: #000000;
+}
+
+.tert-btn:active {
+  .icon-design {
+    scale: 0.98;
   }
   color: #000000;
 }
