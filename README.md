@@ -1,21 +1,23 @@
-<<<<<<< HEAD
-# React + Vite
+# Hope Rise Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A hero section for a charity website, inspired by a Dribbble design created by Phenomenon Studio.
 
-Currently, two official plugins are available:
+This project focuses on clean layout structure, modern UI styling, and using React.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Project Goal
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The purpose of this project was to:
 
-## Expanding the ESLint configuration
+- Practice converting UI designs into functional code
+- Improve component structure and layout control
+- Strengthen front-end development skills
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# hoperise-clone
-Charity landing page built from Dribbble design. Design by Phenomenon Studio (Link to Dribbble design: https://dribbble.com/shots/26290772-HopeRise-Charity-Landing-Page-Design)
->>>>>>> f952eafc5d3ed538cdfb1f451ab4e8f30b1cc737
+---
+
+## 📸 Inspiration
+
+Original UI design concept by **Phenomenon Studio** (via Dribbble): https://dribbble.com/shots/26290772-HopeRise-Charity-Landing-Page-Design.
+
+This is a front-end implementation for learning and practice purposes only.
